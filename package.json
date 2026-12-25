@@ -6,7 +6,9 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "dev:qa": "next dev previous-versions/qa -p 3001",
+    "dev:full-stack": "next dev previous-versions/full-stack -p 3002"
   },
   "dependencies": {
     "framer-motion": "^14.14.0",
