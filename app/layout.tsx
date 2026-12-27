@@ -9,9 +9,9 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Rashika T | Full Stack Engineer",
+  title: "Rashika Thalloju | Full Stack Engineer",
   description:
-    "Portfolio of Rashika T, a full stack engineer working in React, Java and Node.js.",
+    "Portfolio of Rashika Thalloju, a full stack engineer working in React, Java and Node.js.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

@@ -1,11 +1,12 @@
 import type { CSSProperties } from "react";
+import { BriefcaseBusiness, CalendarDays, CodeXml, Link2, Mail, MapPin, Phone } from "lucide-react";
 import CodeTabs from "./components/code-tabs";
-import CopyEmail from "./components/copy-email";
+import ExperienceList from "./components/experience-list";
 import SkillGlobe from "./components/skill-globe";
 import StackLayers from "./components/stack-layers";
-import StylePicker from "./components/style-picker";
+import ThemeToggle from "./components/theme-toggle";
 import TypingText from "./components/typing-text";
-import { contact, jobs, skills, stats } from "./resume-data";
+import { contact, coreStack, skills } from "./resume-data";
 
 const mailto = `mailto:${contact.email}`;
 
@@ -16,11 +17,12 @@ export default function Home() {
         <div className="in">
           <b><a href="#top">{contact.name}</a></b>
           <nav aria-label="Main">
+            <ThemeToggle />
             <a href="#skills">Skills</a>
             <a href="#work">Experience</a>
             <a href="#contact">Contact</a>
           </nav>
-          <a className="btn" href={mailto}>Email me</a>
+          <a className="email-link" href={mailto}>Email me</a>
         </div>
       </div>
 
@@ -29,13 +31,13 @@ export default function Home() {
           <div className="two">
             <div>
               <h1>{contact.name}</h1>
-              <p className="sub">Full stack engineer</p>
+              <p className="sub">Full Stack Engineer with 7+ years of experience</p>
               <TypingText />
               <p className="lead">
                 I build responsive React interfaces and the Java and Node.js services behind them, then test, secure and deploy them to the cloud.
               </p>
               <div className="row">
-                <a className="btn full" href="#contact">Get in touch</a>
+                <a className="btn" href="#contact">Get in touch</a>
                 <a className="btn" href="#work">View experience</a>
                 <a className="btn" href={contact.linkedin} target="_blank" rel="noopener noreferrer">LinkedIn</a>
               </div>
@@ -46,24 +48,34 @@ export default function Home() {
               <CodeTabs />
             </div>
           </div>
-          <div className="nums">
-            {stats.map((stat) => (
-              <div key={stat.label}><b>{stat.value}</b>{stat.label}</div>
-            ))}
-          </div>
         </div>
       </header>
 
       <main>
         <section className="band" id="skills">
           <div className="in">
-            <h2>Skills</h2>
-            <p className="lead">The tools I’ve used across front end, back end, testing and delivery.</p>
-            <div className="list">
+            <h2>What I build with</h2>
+            <p className="lead skills-intro">The tools I reach for first, and what I&apos;ve built with them.</p>
+            <h3 className="skills-subtitle">Core stack</h3>
+            <div className="core-grid">
+              {coreStack.map((item) => (
+                <article
+                  className="core-card"
+                  key={item.name}
+                  style={{ "--c": `var(${item.color})` } as CSSProperties}
+                >
+                  <h4>{item.name}</h4>
+                  <p>{item.description}</p>
+                  <a href={item.href}>See the role</a>
+                </article>
+              ))}
+            </div>
+            <h3 className="skills-subtitle other-skills-title">Also worked with</h3>
+            <div className="skill-rows">
               {skills.map((group) => (
-                <div className="sk" key={group.area} style={{ "--c": `var(${group.color})` } as CSSProperties}>
-                  <h3>{group.area}</h3>
-                  <ul>{group.items.map((item) => <li key={item}>{item}</li>)}</ul>
+                <div className="skill-row" key={group.area} style={{ "--c": `var(${group.color})` } as CSSProperties}>
+                  <h4>{group.area}</h4>
+                  <p>{group.items.join(", ")}</p>
                 </div>
               ))}
             </div>
@@ -73,44 +85,39 @@ export default function Home() {
         <section className="band" id="work">
           <div className="in">
             <h2>Experience</h2>
-            <div className="list">
-              {jobs.map((job) => (
-                <article className="job" key={job.company}>
-                  <div>
-                    <h3>{job.company}</h3>
-                    <p className="m"><b>{job.role}</b><span>{job.period}</span><span>{job.location}</span></p>
-                  </div>
-                  <div>
-                    <p className="o">{job.summary}</p>
-                    <ul>{job.points.map((point) => <li key={point}>{point}</li>)}</ul>
-                    <p className="t">{job.tech}</p>
-                  </div>
-                </article>
-              ))}
-            </div>
+            <ExperienceList />
           </div>
         </section>
       </main>
 
       <footer className="band" id="contact">
-        <div className="in">
-          <h2>Get in touch</h2>
-          <p className="lead">Email, call or message me about full stack, Java or React roles.</p>
-          <dl>
-            <div><dt>Email</dt><dd><a href={mailto}>{contact.email}</a></dd></div>
-            <div><dt>Phone</dt><dd><a href={contact.phoneHref}>{contact.phone}</a></dd></div>
-            <div><dt>LinkedIn</dt><dd><a href={contact.linkedin} target="_blank" rel="noopener noreferrer">{contact.linkedinLabel}</a></dd></div>
-          </dl>
-          <div className="row">
-            <CopyEmail email={contact.email} />
-            <a className="btn" href="/resume.docx" download="Rashika-T-Resume.docx">Download resume</a>
-            <a className="btn" href="#top">Back to top</a>
+        <div className="in contact-content">
+          <div className="contact-grid">
+            <div className="contact-intro">
+              <h2>Let&apos;s work together</h2>
+              <p className="lead">
+                I&apos;m open to new opportunities, including full-time and contract roles, onsite, hybrid or remote.
+              </p>
+              <div className="row contact-actions">
+                <a className="btn" href={mailto}>Email me about a role</a>
+                <a className="btn" href="/resume.docx" download="Rashika-T-Resume.docx">Download resume (DOCX)</a>
+              </div>
+            </div>
+            <dl className="contact-links">
+              <div><dt><Mail aria-hidden="true" />Email</dt><dd><a href={mailto}>{contact.email}</a></dd></div>
+              <div><dt><Link2 aria-hidden="true" />LinkedIn</dt><dd><a href={contact.linkedin} target="_blank" rel="noopener noreferrer">{contact.linkedinLabel}</a></dd></div>
+              <div><dt><CodeXml aria-hidden="true" />GitHub</dt><dd><a href={contact.github} target="_blank" rel="noopener noreferrer">{contact.githubLabel}</a></dd></div>
+              <div><dt><Phone aria-hidden="true" />Phone</dt><dd><a href={contact.phoneHref}>{contact.phone}</a></dd></div>
+            </dl>
           </div>
+          <dl className="contact-summary">
+            <div><dt><BriefcaseBusiness aria-hidden="true" />Looking for</dt><dd>{contact.roleInterest}</dd></div>
+            <div><dt><MapPin aria-hidden="true" />Location</dt><dd>{contact.location}</dd></div>
+            <div><dt><CalendarDays aria-hidden="true" />Availability</dt><dd>{contact.availability}</dd></div>
+          </dl>
         </div>
       </footer>
 
-      {/* Remove this line to hide the style and graphic switcher from visitors. */}
-      <StylePicker />
     </>
   );
 }

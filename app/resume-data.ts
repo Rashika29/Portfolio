@@ -1,25 +1,63 @@
 export const contact = {
-  name: "Rashika T",
+  name: "Rashika Thalloju",
   email: "Rashikathalloju12@gmail.com",
   phone: "(515) 599-6841",
   phoneHref: "tel:+15155996841",
   linkedin: "https://www.linkedin.com/in/rashika-thalloju-15138b1b6",
-  linkedinLabel: "linkedin.com/in/rashika-thalloju-15138b1b6",
+  linkedinLabel: "Rashika Thalloju",
+  github: "https://github.com/Rashika29",
+  githubLabel: "github.com/Rashika29",
+  roleInterest: "Full stack, Java/React and front end roles",
+  location: "California",
+  availability: "Immediate",
 };
 
-export const stats = [
-  { value: "7+", label: "years of experience" },
-  { value: "5", label: "companies" },
-  { value: "3", label: "cloud platforms" },
-  { value: "60+", label: "tools and technologies" },
+export const coreStack = [
+  {
+    name: "React",
+    color: "--a",
+    description: "Reusable components, hooks and shared state for fast, responsive interfaces.",
+    href: "#experience-0",
+  },
+  {
+    name: "TypeScript",
+    color: "--a",
+    description: "Typed props, models and API responses that catch bugs before runtime.",
+    href: "#experience-1",
+  },
+  {
+    name: "React Native",
+    color: "--a",
+    description: "One codebase for iOS and Android apps, shaped closely with UI/UX teams.",
+    href: "#experience-0",
+  },
+  {
+    name: "Java",
+    color: "--a",
+    description: "Clean, object-oriented back end code across Java 8, 11 and 17.",
+    href: "#experience-3",
+  },
+  {
+    name: "Spring Boot",
+    color: "--a",
+    description: "REST APIs with authentication, validation and database access built in.",
+    href: "#experience-0",
+  },
+  {
+    name: "Node.js",
+    color: "--a",
+    description: "Lightweight APIs with Express.js, sharing TypeScript across the stack.",
+    href: "#experience-1",
+  },
 ];
 
 export const skills = [
-  { area: "Front end", color: "--a", items: ["React.js", "TypeScript", "JavaScript (ES6+)", "Redux", "React Hooks", "React Router", "React Native", "Angular", "RxJS", "HTML5", "CSS3", "SCSS", "Tailwind CSS", "Material UI", "Bootstrap"] },
-  { area: "Back end", color: "--b", items: ["Java 8/11/17", "Spring Boot", "Spring Security", "Hibernate", "Node.js", "Express.js", "Python", "FastAPI", "Flask", "REST APIs", "Kafka", "RabbitMQ", "OAuth 2.0", "JWT", "PostgreSQL", "MySQL", "Oracle", "SQL Server", "MongoDB", "DynamoDB", "Cassandra"] },
-  { area: "Testing", color: "--ok", items: ["Playwright", "Cypress", "Selenium", "JUnit", "Mockito", "TestNG", "Cucumber BDD", "Postman", "REST Assured", "BrowserStack"] },
-  { area: "Cloud", color: "--w", items: ["AWS", "Azure", "GCP", "Docker", "Kubernetes", "Jenkins", "GitHub Actions", "GitLab CI/CD", "Azure DevOps", "Splunk"] },
-  { area: "AI tools", color: "--bad", items: ["GitHub Copilot", "Claude", "ChatGPT", "Devin AI", "Model Context Protocol"] },
+  { area: "Front end", color: "--a", items: ["JavaScript (ES6+)", "Redux", "React Hooks", "React Router", "Angular", "RxJS", "HTML5", "CSS3", "SCSS", "Tailwind CSS", "Material UI", "Bootstrap"] },
+  { area: "Back end", color: "--a", items: ["Spring Security", "Hibernate", "Express.js", "Python", "FastAPI", "Flask", "REST APIs", "Kafka", "RabbitMQ", "OAuth 2.0", "JWT"] },
+  { area: "Databases", color: "--a", items: ["PostgreSQL", "MySQL", "Oracle", "SQL Server", "MongoDB", "DynamoDB", "Cassandra"] },
+  { area: "Testing", color: "--a", items: ["Playwright", "Cypress", "Selenium", "JUnit", "Mockito", "TestNG", "Cucumber BDD", "Postman", "REST Assured", "BrowserStack"] },
+  { area: "Cloud & DevOps", color: "--a", items: ["AWS", "Azure", "GCP", "Docker", "Kubernetes", "Jenkins", "GitHub Actions", "GitLab CI/CD", "Azure DevOps", "Splunk"] },
+  { area: "AI tools", color: "--a", items: ["GitHub Copilot", "Claude", "ChatGPT", "Devin AI", "Model Context Protocol"] },
 ];
 
 export const jobs = [
