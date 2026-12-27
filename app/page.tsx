@@ -29,7 +29,7 @@ export default function Home() {
           <div className="two">
             <div>
               <h1>{contact.name}</h1>
-              <p className="sub">Full stack engineer for banking and enterprise web applications</p>
+              <p className="sub">Full stack engineer</p>
               <TypingText />
               <p className="lead">
                 I build responsive React interfaces and the Java and Node.js services behind them, then test, secure and deploy them to the cloud.
