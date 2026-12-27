@@ -18,6 +18,7 @@ export default function Home() {
           <b><a href="#top">{contact.name}</a></b>
           <nav aria-label="Main">
             <ThemeToggle />
+            <a href="#about">About</a>
             <a href="#skills">Skills</a>
             <a href="#work">Experience</a>
             <a href="#contact">Contact</a>
@@ -29,7 +30,7 @@ export default function Home() {
       <header className="band hero" id="top">
         <div className="in">
           <div className="two">
-            <div>
+            <div id="about">
               <h1>{contact.name}</h1>
               <p className="sub">Full Stack Engineer with 7+ years of experience</p>
               <TypingText />
@@ -84,7 +85,7 @@ export default function Home() {
 
         <section className="band" id="work">
           <div className="in">
-            <h2>Experience</h2>
+            <h2>Professional Experience</h2>
             <ExperienceList />
           </div>
         </section>
