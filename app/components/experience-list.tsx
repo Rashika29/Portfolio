@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { MapPin } from "lucide-react";
 import { jobs } from "../resume-data";
 
 export default function ExperienceList() {
@@ -29,9 +30,12 @@ export default function ExperienceList() {
               </span>
             </button>
             <div className="job-details" id={detailsId} hidden={!isOpen}>
-              <p className="o">{job.summary}</p>
-              <p className="job-location">{job.location}</p>
+              <p className="job-location" style={{ display: "inline-flex", alignItems: "center", gap: "5px" }}>
+                <MapPin aria-hidden="true" />
+                <span>{job.location}</span>
+              </p>
               <ul>{job.points.map((point) => <li key={point}>{point}</li>)}</ul>
+              <h4 className="job-tech-heading">Tools &amp; Technologies</h4>
               <p className="t">{job.tech}</p>
             </div>
           </article>

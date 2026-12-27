@@ -98,21 +98,23 @@ h1{font-size:clamp(36px,5vw,64px);font-weight:800;letter-spacing:-.045em;line-he
 
 /* Experience */
 #work.band{padding-top:24px;padding-bottom:24px}
-.job{--job-accent:var(--a);display:grid;grid-template-columns:minmax(0,1fr);gap:0;margin:0 0 16px;padding:0;border:1px solid color-mix(in srgb,var(--a) 32%,var(--line));border-left:4px solid var(--job-accent);border-radius:14px;background:color-mix(in srgb,var(--glass) 82%,var(--up));overflow:hidden;transition:border-color .15s,background .15s}
-.job-toggle{display:flex;flex-wrap:wrap;align-items:center;gap:12px 16px;width:100%;min-height:100px;padding:22px 26px;border:0;border-radius:0;background:transparent;text-align:left;color:var(--ink);font:inherit;transition:background .15s}
+.job{--job-accent:var(--a);display:grid;grid-template-columns:minmax(0,1fr);gap:0;margin:0 0 16px;padding:0;border:.75px solid color-mix(in srgb,var(--a) 22%,var(--line));border-left:2px solid var(--job-accent);border-radius:14px;background:color-mix(in srgb,var(--glass) 82%,var(--up));overflow:hidden;transition:border-color .15s,background .15s}
+.job-toggle{display:flex;flex-wrap:wrap;align-items:center;gap:12px 16px;width:100%;min-height:0;padding:10px 20px;border:0;border-radius:0;background:transparent;text-align:left;color:var(--ink);font:inherit;transition:background .15s}
 .job-toggle:hover{border-color:transparent;background:color-mix(in srgb,var(--job-accent) 5%,transparent)}
 .job-toggle:focus-visible{outline:2px solid var(--w);outline-offset:-5px}
 .job-role{font-size:15px;line-height:1.25;font-weight:700}
-.job-company{flex:none;padding:7px 12px;border:1px solid color-mix(in srgb,var(--job-accent) 36%,var(--line));border-radius:6px;background:color-mix(in srgb,var(--job-accent) 8%,var(--card));color:var(--job-accent);font:600 11px/1.2 var(--mono)}
+.job-company{flex:none;padding:7px 12px;border:.75px solid color-mix(in srgb,var(--job-accent) 24%,var(--line));border-radius:6px;background:color-mix(in srgb,var(--job-accent) 8%,var(--card));color:var(--job-accent);font:600 11px/1.2 var(--mono)}
 .job-period{display:flex;align-items:center;gap:10px;margin-left:auto;color:var(--soft);font:500 11px/1.4 var(--mono);white-space:nowrap}
 .job-period-dot{width:8px;height:8px;flex:none;border-radius:50%;background:var(--job-accent)}
 .job-details{grid-column:1;margin:0 26px;padding:20px 0 24px;border-top:1px solid color-mix(in srgb,var(--job-accent) 24%,var(--line))}
-.job .o{font-size:12px;line-height:1.5;font-weight:600;max-width:60ch;margin-bottom:16px}
-.job-location{margin:0 0 14px;color:var(--soft);font-size:12px}
-.job ul{list-style:disc;padding-left:18px;max-width:70ch;margin-top:0}
+.job .o{width:100%;max-width:none;font-size:12px;line-height:1.5;font-weight:600;margin-bottom:16px}
+.job-location{display:inline-flex;align-items:center;gap:5px;margin:0 0 14px;color:var(--soft);font-size:12px}
+.job-location svg{width:14px;height:14px;flex:none;color:var(--a)}
+.job ul{width:100%;max-width:none;list-style:disc;padding-left:18px;margin-top:0}
 .job li{margin-bottom:8px;font-size:12px}
 .job li::marker{color:var(--a)}
-.job .t{font:400 11px/1.7 var(--mono);color:var(--soft);margin-top:16px;max-width:76ch}
+.job-tech-heading{margin:16px 0 4px;color:var(--ink);font-size:12px;line-height:1.4}
+.job .t{width:100%;max-width:none;font:400 11px/1.7 var(--mono);color:var(--soft);margin:0}
 
 /* Contact */
 #contact{background:transparent}
@@ -134,7 +136,7 @@ h1{font-size:clamp(36px,5vw,64px);font-weight:800;letter-spacing:-.045em;line-he
 
 /* Smaller screens */
 @media(max-width:880px){.two{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:800px){.job-toggle{min-height:88px;padding:18px 20px}.job-role{font-size:15px}.job-period{margin-left:auto}.job-details{margin:0 20px}}
+@media(max-width:800px){.job-toggle{min-height:0;padding:10px 18px}.job-role{font-size:15px}.job-period{margin-left:auto}.job-details{margin:0 20px}}
 @media(max-width:700px){.core-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.skill-row{grid-template-columns:110px minmax(0,1fr);gap:12px}}
 @media(max-width:640px){.top .email-link{display:none}.top .in{gap:8px 12px}.top nav{gap:10px;font-size:11px}.top b{font-size:13px}}
 @media(max-width:560px){
@@ -143,7 +145,7 @@ h1{font-size:clamp(36px,5vw,64px);font-weight:800;letter-spacing:-.045em;line-he
   .skill-row{grid-template-columns:minmax(0,1fr);gap:4px}
   .vis{padding:14px;min-height:0}
   #ball{min-height:360px;font-size:12px}
-  .job-toggle{gap:10px 12px;padding:16px}
+  .job-toggle{min-height:0;gap:8px 10px;padding:10px 14px}
   .job-role{font-size:15px}
   .job-company{font-size:11px}
   .job-period{font-size:11px}
