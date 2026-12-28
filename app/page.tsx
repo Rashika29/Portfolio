@@ -101,7 +101,7 @@ export default function Home() {
               </p>
               <div className="row contact-actions">
                 <a className="btn" href={mailto}>Email me about a role</a>
-                <a className="btn" href="/resume.docx" download="Rashika-T-Resume.docx">Download resume (DOCX)</a>
+                <a className="btn" href="resume.docx" download="Rashika-T-Resume.docx">Download resume (DOCX)</a>
               </div>
             </div>
             <dl className="contact-links">
