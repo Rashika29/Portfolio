@@ -7,7 +7,6 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "dev:qa": "next dev previous-versions/qa -p 3001",
     "dev:full-stack": "next dev previous-versions/full-stack -p 3002"
   },
   "dependencies": {
